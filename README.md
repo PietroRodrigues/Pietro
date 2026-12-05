@@ -7,7 +7,9 @@ Este repositório representa uma versão anterior do meu portfólio. O ponto de 
 ## Demonstração
 
 <!-- MÍDIA: inserir captura da página inicial em docs/media/pietro-site-home.png. -->
+<!-- ![Página inicial do site pessoal](docs/media/pietro-site-home.png) -->
 <!-- MÍDIA: inserir captura da seção de portfólio em docs/media/pietro-site-projects.png. -->
+<!-- ![Seção de projetos do site pessoal](docs/media/pietro-site-projects.png) -->
 
 ## Seções implementadas
 
