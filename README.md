@@ -13,8 +13,8 @@ Depois de enviar os arquivos para docs/media/, remova somente os delimitadores H
 -->
 <!--
 <p align="center">
-  <img src="docs/media/pietro-site-home.png" alt="Página inicial do site pessoal" width="46%">
-  <img src="docs/media/pietro-site-projects.png" alt="Seção de projetos do site pessoal" width="46%">
+  <img src="docs/media/pietro-site-home.png" alt="Página inicial do site pessoal" width="340">
+  <img src="docs/media/pietro-site-projects.png" alt="Seção de projetos do site pessoal" width="340">
 </p>
 -->
 
