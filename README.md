@@ -1,45 +1,44 @@
-# Pietro Rodrigues — Portfolio Website
+# Pietro — Site pessoal (projeto histórico)
 
-Personal portfolio website built with **HTML, CSS, and JavaScript**. The project presents professional information, academic background, portfolio projects, and contact details.
+Site pessoal desenvolvido com **HTML, CSS e JavaScript**, criado como exercício prático de desenvolvimento web e organização de conteúdo em uma página com navegação por seções.
 
-## About
+Este repositório representa uma versão anterior do meu portfólio. O ponto de entrada profissional atual é o [perfil do GitHub](https://github.com/PietroRodrigues).
 
-This repository contains an early version of my personal developer portfolio. The website was created to practice front-end development and organize professional information into an interactive single-page experience.
+## Demonstração
 
-## Sections
+<!-- MÍDIA: inserir captura da página inicial em docs/media/pietro-site-home.png. -->
+<!-- MÍDIA: inserir captura da seção de portfólio em docs/media/pietro-site-projects.png. -->
 
-- **About me** — personal and professional introduction
-- **Education** — academic background and training
-- **Portfolio** — selected projects
-- **Contact** — contact and social information
+## Seções implementadas
 
-## Technologies
+- **Sobre:** apresentação pessoal e interesses em tecnologia.
+- **Formação:** histórico acadêmico e cursos.
+- **Portfólio:** apresentação de projetos com imagens e links externos.
+- **Contato:** formulário visual com campos HTML.
 
-- **HTML5** — structure and content
-- **CSS3** — styling and layout
-- **JavaScript** — section navigation and interactions
+O formulário está configurado com `action="#"`; portanto, não envia mensagens para um serviço ou backend.
 
-## Project Structure
+## Tecnologias
+
+- **HTML5** — estrutura semântica e conteúdo.
+- **CSS3** — layout e apresentação visual.
+- **JavaScript** — navegação entre seções e interações.
+
+## Estrutura
 
 ```text
 Pietro/
-├── Image/       # Website images
-├── index.html   # Main page
-├── estilos.css  # Page styles
-├── meuScript.js # Interactive behavior
+├── Image/          # Imagens utilizadas no site
+├── index.html      # Estrutura da página
+├── estilos.css     # Estilos
+├── meuScript.js    # Navegação e interações
 └── README.md
 ```
 
-## Purpose
+## Executar localmente
 
-The project was developed as a practical exercise in **web development**, focusing on page structure, styling, JavaScript interactions, and portfolio presentation.
+Não há etapa de build ou dependências externas. Abra `index.html` diretamente no navegador ou utilize a extensão Live Server no VS Code.
 
-## Status
+## Contexto
 
-This is an older personal portfolio project. It is preserved as part of my development history and learning process.
-
-## Author
-
-**Pietro Rodrigues**
-
-[GitHub](https://github.com/PietroRodrigues)
+Projeto preservado como parte do histórico de aprendizagem em desenvolvimento front-end. Links para projetos externos e informações de contato podem refletir versões antigas e devem ser conferidos antes de reutilizar o conteúdo.
